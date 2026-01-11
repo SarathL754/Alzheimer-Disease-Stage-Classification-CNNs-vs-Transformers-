@@ -1,0 +1,47 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== Data (DO NOT COMMIT) =====
+data/
+dataset/
+datasets/
+train/
+valid/
+val/
+test/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# ===== Model outputs/checkpoints =====
+checkpoints/
+runs/
+wandb/
+mlruns/
+outputs/
+results/
+checkpoint-*/
+
+# ===== HuggingFace cache =====
+.cache/
+huggingface/
+**/.cache/huggingface/
+
+# ===== Colab =====
+sample_data/
+
+# ===== Env / secrets =====
+.env
+*.pem
+*.key
+credentials*.json
+token.json
