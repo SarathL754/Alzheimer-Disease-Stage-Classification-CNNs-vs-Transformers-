@@ -164,14 +164,6 @@ These reflect clinically-realistic ambiguity: early-stage Alzheimer’s changes 
 
 Model choice should be driven by data characteristics. For structured, low-texture medical imaging such as MRI scans, CNNs remain strong baselines and outperformed Vision Transformers in this project. EfficientNet-B0 showed the best trade-off between performance and efficiency. Transformers may improve with larger, more diverse medical image datasets or additional domain-specific pretraining.
 
----
-
-## Contact & License
-
-- Author: SarathL754
-- GitHub: https://github.com/SarathL754
-- License: Add a LICENSE file to the repository (e.g., MIT or Apache-2.0) if you want to share the code publicly.
-
 If you’d like, I can:
 - Convert this README into a polished GitHub `README.md` with badges and a short demo GIF.
 - Generate a `requirements.txt` by extracting the notebook imports if you paste the import cells from the notebook.
